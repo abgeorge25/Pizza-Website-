@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Online - Ellwood City Pizza</title>
+  <link rel="stylesheet" href="stylesheet16.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html" class="active">Order Online</a>
+  </nav>
+
+  <main>
+    <h1>Order Your Pizza 🍕</h1>
+
+    <section class="menu">
+      <h2>Select Your Pizza</h2>
+      <select id="pizzaSelect">
+        <option value="0">-- Choose a pizza --</option>
+        <option value="12">Cheese Pizza - $12</option>
+        <option value="14">Pepperoni Pizza - $14</option>
+        <option value="16">Meat Lovers - $16</option>
+        <option value="15">Veggie Supreme - $15</option>
+      </select>
+
+      <h2>Add Toppings ($1 each)</h2>
+      <div class="toppings">
+        <label><input type="checkbox" value="1"> Mushrooms</label>
+        <label><input type="checkbox" value="1"> Onions</label>
+        <label><input type="checkbox" value="1"> Peppers</label>
+        <label><input type="checkbox" value="1"> Extra Cheese</label>
+      </div>
+
+      <h2>Choose a Drink</h2>
+      <select id="drinkSelect">
+        <option value="0">-- Choose a drink --</option>
+        <option value="2">Soda - $2</option>
+        <option value="3">Lemonade - $3</option>
+        <option value="1.5">Water - $1.50</option>
+      </select>
+
+      <button id="addToCart">Add to Cart</button>
+    </section>
+
+    <section class="cart">
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <h3>Total: $<span id="cartTotal">0.00</span></h3>
+      <button id="checkoutBtn">Checkout</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
